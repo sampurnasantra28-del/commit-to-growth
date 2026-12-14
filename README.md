@@ -26,3 +26,17 @@ I am preparing for Google Summer of Code 2028.
 
 Become a confident open-source contributor.
 
+\## Git Branching Practice
+
+
+
+Learning how to:
+
+\- Create branches
+
+\- Switch between branches
+
+\- Work independently
+
+\- Merge changes
+
